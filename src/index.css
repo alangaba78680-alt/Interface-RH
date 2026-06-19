@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Roboto:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base resets & custom scrollbar to match premium minimal mock */
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #080808;
+    background-color: #FFFFFF;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #E5E4E0;
+  border-radius: 4px;
+}
+
+/* HIGH FIDELITY DARK MODE RESOLUTIONS */
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #09090B !important;
+  color: #F4F4F5 !important;
+}
+
+/* Background overrides */
+.dark .bg-white {
+  background-color: #18181B !important;
+}
+
+.dark .bg-\[\#FFFDFD\] {
+  background-color: #09090B !important;
+}
+
+.dark .bg-\[\#FBFBFA\] {
+  background-color: #202023 !important;
+}
+
+.dark .bg-neutral-100 {
+  background-color: #18181B !important;
+}
+
+.dark .bg-neutral-50 {
+  background-color: #27272A !important;
+}
+
+/* Borders and lines */
+.dark .border-\[\#E5E4E0\] {
+  border-color: #27272A !important;
+}
+
+.dark .divide-\[\#E5E4E0\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #27272A !important;
+}
+
+.dark .border-gray-200, .dark .border-neutral-200 {
+  border-color: #27272A !important;
+}
+
+/* Text overrides */
+.dark .text-\[\#080808\] {
+  color: #F4F4F5 !important;
+}
+
+.dark .text-\[\#080808\]\/80 {
+  color: rgba(244, 244, 245, 0.8) !important;
+}
+
+.dark .text-\[\#080808\]\/70 {
+  color: rgba(244, 244, 245, 0.7) !important;
+}
+
+.dark .text-\[\#080808\]\/60 {
+  color: rgba(244, 244, 245, 0.6) !important;
+}
+
+.dark .text-\[\#080808\]\/50 {
+  color: rgba(244, 244, 245, 0.5) !important;
+}
+
+.dark .text-\[\#080808\]\/40 {
+  color: rgba(244, 244, 245, 0.4) !important;
+}
+
+.dark .text-\[\#080808\]\/30 {
+  color: rgba(244, 244, 245, 0.3) !important;
+}
+
+.dark .text-gray-900, .dark .text-neutral-900 {
+  color: #F4F4F5 !important;
+}
+
+.dark .text-gray-700, .dark .text-neutral-700 {
+  color: rgba(244, 244, 245, 0.8) !important;
+}
+
+.dark .text-gray-600, .dark .text-neutral-600 {
+  color: rgba(244, 244, 245, 0.7) !important;
+}
+
+.dark .text-gray-500, .dark .text-neutral-500 {
+  color: rgba(244, 244, 245, 0.5) !important;
+}
+
+.dark .text-gray-400, .dark .text-neutral-400 {
+  color: rgba(244, 244, 245, 0.4) !important;
+}
+
+/* Form elements & list items */
+.dark input, .dark textarea, .dark select {
+  background-color: #18181B !important;
+  color: #F4F4F5 !important;
+  border-color: #27272A !important;
+}
+
+.dark input:focus, .dark textarea:focus, .dark select:focus {
+  border-color: #634FFF !important;
+}
+
+.dark aside, .dark nav {
+  background-color: #18181B !important;
+  border-color: #27272A !important;
+}
+
+.dark .fixed .bg-white {
+  background-color: #18181B !important;
+  border-color: #27272A !important;
+}
+
+/* Interactive elements in dark mode */
+.dark .hover\:bg-\[\#F8F7FF\]:hover {
+  background-color: rgba(99, 79, 255, 0.08) !important;
+}
+
+.dark .hover\:bg-\[\#FBFBFA\]:hover {
+  background-color: #27272A !important;
+}
+
+/* Custom scrollbar track for dark theme */
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #27272A;
+}
+
+

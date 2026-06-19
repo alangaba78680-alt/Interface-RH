@@ -1,0 +1,6 @@
+{
+  "name": "Interface Entreprise",
+  "description": "Portail collaborateur RH simple, rapide et unifié pour la consultation des documents et la gestion des congés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
